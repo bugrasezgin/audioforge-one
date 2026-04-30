@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Simülasyon çıktıları (büyük dosyalar)
+*.png
+*.wav
+*.aiff
+
+# KiCad
+*.kicad_prl
+*-backups/
+fp-info-cache
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Geçici
+*.tmp
+*.bak
